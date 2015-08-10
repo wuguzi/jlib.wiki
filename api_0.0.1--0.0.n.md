@@ -1,14 +1,14 @@
 **Map**
 >var map = new Map();
->map.put(k, v);//存放键值对
->map.getValue(k);//得到value
->map.getKey(v);//得到key
->map.toArrayValue();//得到value数组
->map.toArrayKey();//得到key数组
->map.toJson();//Json化
->map.size();//长度
->map.remove(k);//删除指定key对应的value
->map.toString();//string化
+map.put(k, v);//存放键值对
+map.getValue(k);//得到value
+map.getKey(v);//得到key
+map.toArrayValue();//得到value数组
+map.toArrayKey();//得到key数组
+map.toJson();//Json化
+map.size();//长度
+map.remove(k);//删除指定key对应的value
+map.toString();//string化
 
 **Array** 
 >var array = new Array();

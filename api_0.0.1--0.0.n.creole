@@ -75,8 +75,11 @@
 `sessionstor.init()//判断浏览器是否支持localStorage功能，返回boo`
 
 `sessionstor.set(k, o)//设置键值对`
+
 `sessionstor.get(k)//得到缓存数据`
+
 `sessionstor.remove(k)//key对应的整条数据`
+
 `sessionstor.clear()//清理缓存`
 
 
